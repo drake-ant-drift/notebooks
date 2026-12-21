@@ -1,0 +1,9 @@
+/* notebooks (drake-ant-drift): Run tests locally before making changes. */
+:root {
+  --bg: #fafafa;
+  --fg: #18181b;
+}
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+}
